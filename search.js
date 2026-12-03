@@ -12,12 +12,6 @@ const portfolioIndex = [
     href: "index.html#habilidades"
   },
   {
-    title: "Trajetória",
-    section: "Início · Trajetória",
-    text: "Estados Unidos 2022 2026 Eisenhower High School Macomb Community College São Paulo 2026 2030 ESPM graduação Film Cinema Video Studies Cinema Audiovisual",
-    href: "index.html#trajetoria"
-  },
-  {
     title: "Sobre · Biografia",
     section: "Menu Sobre",
     text: "raízes artísticas interior São Paulo vivências Estados Unidos audiovisual cinema direção fotografia som montagem curiosidade arte",
@@ -70,6 +64,12 @@ const portfolioIndex = [
     section: "Projeto",
     text: "ciclos produção projeto disciplina audiovisual cinema",
     href: "projetos.html#projeto-ciclos"
+  },
+  {
+    title: "Desenhos",
+    section: "Portfólio · Desenhos",
+    text: "desenhos ilustrações arte trabalhos visuais",
+    href: "desenhos.html"
   },
   {
     title: "Começando minha trajetória no cinema",
